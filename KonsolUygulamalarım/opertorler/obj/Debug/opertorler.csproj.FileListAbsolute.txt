@@ -1,0 +1,7 @@
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\bin\Debug\opertorler.exe.config
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\bin\Debug\opertorler.exe
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\bin\Debug\opertorler.pdb
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\obj\Debug\opertorler.csproj.AssemblyReference.cache
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\obj\Debug\opertorler.csproj.CoreCompileInputs.cache
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\obj\Debug\opertorler.exe
+\\S2HOCA\Users\ARIBILGI\Desktop\ÖĞRETMEN PAYLAŞIM\VEDAT HOCA SALI PERŞEMBE\KODLAR\KONSOL\KonsolUygulamalarım\opertorler\obj\Debug\opertorler.pdb
